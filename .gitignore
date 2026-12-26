@@ -1,0 +1,7 @@
+# Abaikan dataset mentah & file sementara
+dataset/
+Train/
+Test/
+Meta/
+__pycache__/
+*.pyc
