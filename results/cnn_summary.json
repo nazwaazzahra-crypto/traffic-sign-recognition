@@ -1,0 +1,10 @@
+{
+  "model": "Custom CNN",
+  "input_size": [
+    32,
+    32,
+    3
+  ],
+  "parameters": 1126859,
+  "validation_accuracy": 0.998
+}

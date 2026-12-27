@@ -1,0 +1,9 @@
+{
+  "total_classes": 43,
+  "total_images": 39209,
+  "min_images_per_class": 210,
+  "max_images_per_class": 2250,
+  "avg_width": 53.52,
+  "avg_height": 52.66,
+  "invalid_images_sampled": 0
+}

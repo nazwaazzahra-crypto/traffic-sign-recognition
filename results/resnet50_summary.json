@@ -1,0 +1,10 @@
+{
+  "model": "ResNet50",
+  "input_size": [
+    64,
+    64,
+    3
+  ],
+  "parameters": 24123307,
+  "validation_accuracy": 0.3933
+}

@@ -1,0 +1,11 @@
+=== RINGKASAN ANALISIS PROYEK GTSRB ===
+Dataset           : GTSRB (German Traffic Sign Recognition Benchmark)
+Total Kelas       : 43
+Total Gambar      : 39209
+Rata-rata Dimensi : 53.52 x 52.66 px
+Gambar Rusak      : 0 (dari sampel)
+
+=== PERFORMA MODEL ===
+Custom CNN (32x32) : 99.80% | 1,126,859 parameter
+ResNet50   (64x64) : 39.33% | 24,123,307 parameter
+Model Terbaik      : Custom CNN (99.80%)

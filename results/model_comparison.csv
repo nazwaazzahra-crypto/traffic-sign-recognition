@@ -1,0 +1,3 @@
+Model,Input Size,Parameters,Validation Accuracy
+Custom CNN,32x32,1126859,0.998
+ResNet50,64x64,24123307,0.3933
