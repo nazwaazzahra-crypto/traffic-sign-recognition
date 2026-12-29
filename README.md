@@ -33,6 +33,30 @@ Dashboard dibangun dengan tampilan **Dark Mode modern** menggunakan **Top Naviga
 
 ---
 
+## 📈 Visualisasi Dataset & Evaluasi
+
+### 1. Perbandingan Performa Model
+![Perbandingan Performa Model](results/model_performance_comparison.png)
+
+### 2. Perbandingan Efisiensi Parameter
+![Perbandingan Efisiensi Model](results/model_efficiency_comparison.png)
+
+### 3. Distribusi Kelas Dataset GTSRB
+![Distribusi Kelas GTSRB](results/class_distribution.png)
+
+### 4. Sebaran Dimensi Gambar
+![Dimensi Gambar](results/image_dimensions.png)
+
+### 5. Contoh Augmentasi Data
+![Contoh Augmentasi](results/augmentation_examples.png)
+
+### 6. Contoh Rambu Lalu Lintas (`assets/sign_examples/`)
+| Class 0 | Class 1 | Class 2 | Class 3 |
+| :---: | :---: | :---: | :---: |
+| ![Class 0](assets/sign_examples/class_0.png) | ![Class 1](assets/sign_examples/class_1.png) | ![Class 2](assets/sign_examples/class_2.png) | ![Class 3](assets/sign_examples/class_3.png) |
+
+---
+
 ## 🗂️ Struktur Folder Proyek
 
 ```text
